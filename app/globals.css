@@ -1,0 +1,145 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    /* Pastel Pet Theme - Warm, Cozy Colors */
+    --background: 30 71% 94%;
+    --foreground: 0 0% 20%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 20%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 20%;
+    --primary: 8 100% 71%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 12 89% 88%;
+    --secondary-foreground: 0 0% 20%;
+    --muted: 30 33% 90%;
+    --muted-foreground: 0 0% 45%;
+    --accent: 0 83% 79%;
+    --accent-foreground: 0 0% 20%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 30 33% 88%;
+    --input: 30 33% 92%;
+    --ring: 8 100% 71%;
+    --chart-1: 8 100% 71%;
+    --chart-2: 12 89% 88%;
+    --chart-3: 30 33% 90%;
+    --chart-4: 0 83% 79%;
+    --chart-5: 15 100% 83%;
+    --radius: 1rem;
+    --sidebar-background: 30 71% 96%;
+    --sidebar-foreground: 0 0% 20%;
+    --sidebar-primary: 8 100% 71%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 12 89% 88%;
+    --sidebar-accent-foreground: 0 0% 20%;
+    --sidebar-border: 30 33% 88%;
+    --sidebar-ring: 8 100% 71%;
+  }
+  .dark {
+    --background: 20 14% 18%;
+    --foreground: 30 71% 94%;
+    --card: 20 14% 20%;
+    --card-foreground: 30 71% 94%;
+    --popover: 20 14% 20%;
+    --popover-foreground: 30 71% 94%;
+    --primary: 8 100% 71%;
+    --primary-foreground: 0 0% 10%;
+    --secondary: 12 89% 88%;
+    --secondary-foreground: 20 14% 20%;
+    --muted: 20 14% 28%;
+    --muted-foreground: 30 8% 60%;
+    --accent: 0 83% 79%;
+    --accent-foreground: 20 14% 20%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 20 14% 28%;
+    --input: 20 14% 28%;
+    --ring: 8 100% 71%;
+    --chart-1: 8 100% 71%;
+    --chart-2: 12 89% 88%;
+    --chart-3: 30 33% 90%;
+    --chart-4: 0 83% 79%;
+    --chart-5: 15 100% 83%;
+    --sidebar-background: 20 14% 16%;
+    --sidebar-foreground: 30 71% 94%;
+    --sidebar-primary: 8 100% 71%;
+    --sidebar-primary-foreground: 0 0% 10%;
+    --sidebar-accent: 12 89% 88%;
+    --sidebar-accent-foreground: 20 14% 20%;
+    --sidebar-border: 20 14% 28%;
+    --sidebar-ring: 8 100% 71%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Custom animations for cute pet theme */
+@layer utilities {
+  @keyframes paw-bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+  
+  @keyframes tail-wag {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(15deg); }
+    75% { transform: rotate(-15deg); }
+  }
+  
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-12px); }
+  }
+  
+  @keyframes gentle-pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.8; }
+  }
+  
+  @keyframes shimmer {
+    0% { background-position: -1000px 0; }
+    100% { background-position: 1000px 0; }
+  }
+  
+  .animate-paw-bounce {
+    animation: paw-bounce 1s ease-in-out infinite;
+  }
+  
+  .animate-tail-wag {
+    animation: tail-wag 0.6s ease-in-out infinite;
+  }
+  
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+  
+  .animate-gentle-pulse {
+    animation: gentle-pulse 2s ease-in-out infinite;
+  }
+  
+  .animate-shimmer {
+    animation: shimmer 2s infinite;
+    background-size: 1000px 100%;
+  }
+}
